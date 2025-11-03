@@ -1,4 +1,4 @@
-Welcome to the ising.js wiki!
+[Welcome to the ising.js wiki!](https://github.com/barionleg/ising.js/wiki/Home/)
 
 
 
